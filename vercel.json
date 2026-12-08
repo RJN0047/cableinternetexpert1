@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/xfinity",
+      "destination": "/xfinity/index.html"
+    }
+  ]
+}
